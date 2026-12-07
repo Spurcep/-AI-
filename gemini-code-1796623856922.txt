@@ -1,0 +1,7 @@
+# 이 파일을 복사해 .env로 저장한 뒤 본인 키를 입력하세요. (.env는 GitHub 업로드 금지)
+GOOGLE_API_KEY=여기에_본인_API_키_입력
+# GEMINI_API_KEY=여기에_본인_API_키_입력
+
+# 수업에서 Vertex AI 백엔드를 사용하는 경우 아래 주석을 해제해 설정하세요.
+# GOOGLE_GENAI_USE_VERTEXAI=true
+# GOOGLE_CLOUD_PROJECT=여기에_프로젝트_ID_입력
