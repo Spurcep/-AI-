@@ -1,0 +1,46 @@
+{
+  "RIDE-1001": {
+    "ride_id": "RIDE-1001",
+    "return_time": "2026-12-07T08:42:15",
+    "return_zone_status": "OUT_OF_ZONE_FLAGGED",
+    "gps_error_radius_m": 12.4,
+    "network_drop_detected": false,
+    "parking_photo_status": "VALID_IN_DESIGNATED_AREA",
+    "penalty_amount_krw": 40000,
+    "penalty_status": "CHARGED",
+    "notes": "도심 고층건물 밀집 구간 GPS 다중경로 오차(12.4m) 감지, 주차 사진 정상 업로드"
+  },
+  "RIDE-1002": {
+    "ride_id": "RIDE-1002",
+    "return_time": "2026-12-07T09:15:30",
+    "return_zone_status": "RETURN_INCOMPLETE_TIMEOUT",
+    "gps_error_radius_m": 3.2,
+    "network_drop_detected": true,
+    "parking_photo_status": "UPLOAD_DELAYED_BY_NETWORK",
+    "penalty_amount_krw": 15000,
+    "penalty_status": "CHARGED",
+    "notes": "반납 버튼 클릭 직후 통신 단절 로그 확인, 사진 업로드 2분 지연"
+  },
+  "RIDE-1003": {
+    "ride_id": "RIDE-1003",
+    "return_time": "2026-12-07T14:20:05",
+    "return_zone_status": "NO_PARKING_TOW_ZONE",
+    "gps_error_radius_m": 2.1,
+    "network_drop_detected": false,
+    "parking_photo_status": "VALID_NO_PARKING_ZONE",
+    "penalty_amount_krw": 40000,
+    "penalty_status": "CHARGED",
+    "notes": "GPS 오차 2.1m 이내 정상 측위, 지하철 출입구 앞 즉시 견인 구역 반납 기록"
+  },
+  "RIDE-1004": {
+    "ride_id": "RIDE-1004",
+    "return_time": "2026-12-07T18:05:40",
+    "return_zone_status": "ZONE_BORDER_AMBIGUOUS",
+    "gps_error_radius_m": 4.8,
+    "network_drop_detected": false,
+    "parking_photo_status": "BLURRY_UNVERIFIABLE",
+    "penalty_amount_krw": 20000,
+    "penalty_status": "CHARGED",
+    "notes": "지정 구역 경계선 부근 반납, 야간 사진 흐림으로 자동 판독 불가(경계 사례)"
+  }
+}
